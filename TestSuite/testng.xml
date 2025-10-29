@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<listeners>
+<listener class-name="Listeners.TestNgListeners">
+</listener>
+</listeners>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testCases.TC002_RecoverEmail"/>
+      <class name="testCases.TC101_Toverifyvalidlogindetails"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
